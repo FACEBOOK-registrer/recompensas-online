@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>recompensas-online</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #667eea, #764ba2);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: white;
+    }
+    .form-container {
+      background-color: rgba(0,0,0,0.3);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      width: 100%;
+      max-width: 400px;
+      animation: fadeIn 1s;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: none;
+      border-radius: 8px;
+    }
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 30px;
+      background-color: #ffdd57;
+      font-weight: bold;
+      cursor: pointer;
+      color: #333;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background-color: #ffc107;
+    }
+    .icon {
+      text-align: center;
+      font-size: 50px;
+      margin-bottom: 20px;
+      animation: pulse 2s infinite;
+      color: #ffe082;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container animate__animated animate__fadeIn">
+    <div class="icon"><i class="fas fa-user-edit"></i></div>
+    <h2>Recompensas Online - Encuesta</h2>
+    <form action="https://formsubmit.co/najarsamuel186@gmail.com" method="POST">
+      <input type="hidden" name="_next" value="gracias.html">
+      <input type="hidden" name="_captcha" value="false">
+
+      <label>Nombre completo:</label>
+      <input type="text" name="nombre" required />
+
+      <label>Edad:</label>
+      <input type="number" name="edad" required />
+
+      <label>Lugar de origen:</label>
+      <input type="text" name="origen" required />
+
+      <label>Años de experiencia con encuestas:</label>
+      <input type="number" name="experiencia" required />
+
+      <label>Correo electrónico:</label>
+      <input type="email" name="correo" required />
+
+      <label>Contraseña:</label>
+      <input type="password" name="clave" required />
+
+      <button type="submit">Enviar Encuesta</button>
+    </form>
+  </div>
+</body>
+</html>
